@@ -22,3 +22,13 @@ Runbook für den täglichen Task "what_philosophy: Buffer rollierend auffüllen"
 - Hegel passt am besten, aber Variation über alle Philosophen; nicht zweimal derselbe Philosoph an aufeinanderfolgenden Tagen; keine Passage doppelt (gegen alle bisherigen posts/*.json prüfen).
 - Hooks klein geschrieben, banale moderne Situation (Dating, Geld, Alltag, Therapie, Arbeit). Captions klein, trocken, ohne Punkt am Ende. 3-4 Hashtags, immer #philosophymemes und #philosophy.
 - Max 10 Slides. Vor dem Push Kontaktbogen der tt-Version ansehen: Text darf nicht in die Safe-Zone (rechts 150 px) laufen.
+
+## Sound-Test TikTok (ab 30.11.2026, freigegeben von Bennet)
+Frage: Bringt Musik auf TikTok-Karussells mehr Reichweite? Instagram bleibt unverändert über Buffer.
+- Gilt für alle Posts ab nr 13. Gerade nr: TikTok über Metricool MIT automatischer Musik. Ungerade nr: TikTok über Buffer ohne Musik (wie bisher).
+- Metricool: createScheduledPost, blogId "8330780", date "JJJJ-MM-TTT18:30:00+01:00", info: autoPublish true, draft false, providers [{"network":"tiktok"}], media = alle tt-JPEG-URLs in Reihenfolge, text = caption + Leerzeichen + Hashtags, publicationDate {dateTime:"JJJJ-MM-TTT18:30:00", timezone:"Europe/Berlin"}, tiktokData {title: Hook max. 90 Zeichen, autoAddMusic: true, privacyOption "PUBLIC_TO_EVERYONE", disableComment false, disableDuet false, disableStitch false, commercialContentThirdParty false, commercialContentOwnBrand false, photoCoverIndex 0}.
+- Vor jedem Metricool-Post mit getScheduledPosts prüfen, dass er dort noch nicht steht. Metricool-Gratis: max. 20 geplante Posts im Monat, also nur TikTok und nur gerade nr.
+- Buffer-Slots für TikTok zählen nur die Buffer-Posts. Ein Post gilt als eingeplant, wenn er auf Instagram (Buffer) UND TikTok (Buffer oder Metricool) steht.
+- queue.json: Feld "tt_via": "metricool" oder "buffer" und "sound": true/false je Post eintragen. Status sent für Metricool-Posts über getScheduledPosts bzw. Metricool-Analytics prüfen.
+- Auswertung frühestens nach je 8 Posts pro Gruppe: TikTok Views und Shares pro 1.000 Views (Metricool getAnalyticsDataByMetrics, network tiktok, connector posts), sound true vs. false.
+
