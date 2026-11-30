@@ -32,3 +32,4 @@ Frage: Bringt Musik auf TikTok-Karussells mehr Reichweite? Instagram bleibt unve
 - queue.json: Feld "tt_via": "metricool" oder "buffer" und "sound": true/false je Post eintragen. Status sent für Metricool-Posts über getScheduledPosts bzw. Metricool-Analytics prüfen.
 - Auswertung frühestens nach je 8 Posts pro Gruppe: TikTok Views und Shares pro 1.000 Views (Metricool getAnalyticsDataByMetrics, network tiktok, connector posts), sound true vs. false.
 
+- Ausnahme: 07_find-myself (02.12.) läuft auf TikTok vorgezogen über Metricool mit Musik (Funktionstest, Metricool-ID 448080037). Nicht erneut in Buffer einplanen, nicht in die Testauswertung zählen.

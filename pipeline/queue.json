@@ -61,8 +61,10 @@
    "week": "2026-KW49",
    "date": "2026-12-02",
    "status": "scheduled",
-   "tt_via": "buffer",
-   "sound": false
+   "tt_via": "metricool",
+   "sound": true,
+   "metricool_id": 448080037,
+   "note": "Vorgezogener Musik-Funktionstest (30.11., Bennet), zaehlt nicht in die 8-gegen-8-Auswertung"
   },
   {
    "nr": 8,
