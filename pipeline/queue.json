@@ -24,7 +24,7 @@
    "id": "02_therapist",
    "week": "2026-KW48",
    "date": "2026-11-28",
-   "status": "scheduled",
+   "status": "sent",
    "tt_via": "buffer",
    "sound": false
   },
@@ -33,7 +33,7 @@
    "id": "04_he-knew",
    "week": "2026-KW48",
    "date": "2026-11-29",
-   "status": "scheduled",
+   "status": "sent",
    "tt_via": "buffer",
    "sound": false
   },
