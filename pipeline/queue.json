@@ -42,7 +42,7 @@
    "id": "05_lend-money",
    "week": "2026-KW49",
    "date": "2026-11-30",
-   "status": "scheduled",
+   "status": "sent",
    "tt_via": "buffer",
    "sound": false
   },
@@ -51,7 +51,7 @@
    "id": "06_love",
    "week": "2026-KW49",
    "date": "2026-12-01",
-   "status": "scheduled",
+   "status": "sent",
    "tt_via": "buffer",
    "sound": false
   },
@@ -121,7 +121,7 @@
    "id": "13_same-guy",
    "week": "2026-KW50",
    "date": "2026-12-08",
-   "status": "ready",
+   "status": "scheduled",
    "slides": 4,
    "tt_via": "buffer",
    "sound": false
@@ -131,17 +131,18 @@
    "id": "14_truth",
    "week": "2026-KW50",
    "date": "2026-12-09",
-   "status": "ready",
+   "status": "scheduled",
    "slides": 7,
    "tt_via": "metricool",
-   "sound": true
+   "sound": true,
+   "metricool_id": 449855461
   },
   {
    "nr": 15,
    "id": "15_keys",
    "week": "2026-KW50",
    "date": "2026-12-10",
-   "status": "ready",
+   "status": "scheduled",
    "slides": 4,
    "tt_via": "buffer",
    "sound": false
@@ -151,10 +152,11 @@
    "id": "16_how-much",
    "week": "2026-KW50",
    "date": "2026-12-11",
-   "status": "ready",
+   "status": "scheduled",
    "slides": 5,
    "tt_via": "metricool",
-   "sound": true
+   "sound": true,
+   "metricool_id": 449855879
   },
   {
    "nr": 17,
