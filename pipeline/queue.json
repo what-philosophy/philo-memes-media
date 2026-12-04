@@ -60,7 +60,7 @@
    "id": "07_find-myself",
    "week": "2026-KW49",
    "date": "2026-12-02",
-   "status": "scheduled",
+   "status": "sent",
    "tt_via": "metricool",
    "sound": true,
    "metricool_id": 448080037,
@@ -71,7 +71,7 @@
    "id": "08_what-time",
    "week": "2026-KW49",
    "date": "2026-12-03",
-   "status": "scheduled",
+   "status": "sent",
    "tt_via": "buffer",
    "sound": false
   },
@@ -80,7 +80,7 @@
    "id": "09_parmenides",
    "week": "2026-KW49",
    "date": "2026-12-04",
-   "status": "scheduled",
+   "status": "sent",
    "tt_via": "buffer",
    "sound": false
   },
@@ -163,7 +163,7 @@
    "id": "17_tomorrow",
    "week": "2026-KW50",
    "date": "2026-12-12",
-   "status": "ready",
+   "status": "scheduled",
    "slides": 3,
    "tt_via": "buffer",
    "sound": false
@@ -173,17 +173,18 @@
    "id": "18_exclusive",
    "week": "2026-KW50",
    "date": "2026-12-13",
-   "status": "ready",
+   "status": "scheduled",
    "slides": 4,
    "tt_via": "metricool",
-   "sound": true
+   "sound": true,
+   "metricool_id": 454536705
   },
   {
    "nr": 19,
    "id": "19_example",
    "week": "2026-KW51",
    "date": "2026-12-14",
-   "status": "ready",
+   "status": "scheduled",
    "slides": 5,
    "tt_via": "buffer",
    "sound": false
@@ -207,6 +208,57 @@
    "slides": 4,
    "tt_via": "buffer",
    "sound": false
+  },
+  {
+   "nr": 22,
+   "id": "22_same-order",
+   "week": "2026-KW51",
+   "date": "2026-12-17",
+   "status": "ready",
+   "slides": 4,
+   "tt_via": "metricool",
+   "sound": true
+  },
+  {
+   "nr": 23,
+   "id": "23_boundaries",
+   "week": "2026-KW51",
+   "date": "2026-12-18",
+   "status": "ready",
+   "slides": 5,
+   "tt_via": "buffer",
+   "sound": false
+  },
+  {
+   "nr": 24,
+   "id": "24_type",
+   "week": "2026-KW51",
+   "date": "2026-12-19",
+   "status": "ready",
+   "slides": 4,
+   "tt_via": "metricool",
+   "sound": true
+  },
+  {
+   "nr": 25,
+   "id": "25_party-start",
+   "week": "2026-KW51",
+   "date": "2026-12-20",
+   "status": "ready",
+   "slides": 5,
+   "tt_via": "buffer",
+   "sound": false,
+   "slides_ig": 6
+  },
+  {
+   "nr": 26,
+   "id": "26_what-is-philosophy",
+   "week": "2026-KW52",
+   "date": "2026-12-21",
+   "status": "ready",
+   "slides": 6,
+   "tt_via": "metricool",
+   "sound": true
   }
  ]
 }

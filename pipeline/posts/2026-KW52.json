@@ -1,0 +1,48 @@
+{
+  "week": "2026-KW52",
+  "posts": [
+    {
+      "id": "26_what-is-philosophy",
+      "nr": 26,
+      "philosopher": "Hegel",
+      "format": "Meta",
+      "payoff_kind": "what?",
+      "tag": "so what even is philosophy?",
+      "caption": "nobody asked a follow-up question",
+      "hashtags": "#philosophymemes #hegel #philosophy #christmas",
+      "source_note": "Hegel, The Logic (Encyclopaedia) §§1-2, übers. W. Wallace (Gutenberg #55108)",
+      "items": [
+        {
+          "type": "hook",
+          "text": "my uncle at christmas: so what even is philosophy?\n\nme, quoting hegel:"
+        },
+        {
+          "type": "passage",
+          "src": "G. W. F. Hegel · The Logic, §§1–2 · tr. W. Wallace",
+          "pieces": [
+            {
+              "file": "hegel_logic_wallace.txt",
+              "start": "1.] PHILOSOPHY misses an advantage",
+              "end": "impossible to make a beginning at all.",
+              "fix": [
+                [
+                  "1.] philosophy",
+                  "1.] Philosophy"
+                ]
+              ]
+            },
+            {
+              "file": "hegel_logic_wallace.txt",
+              "start": "2.] This _thinking study of things_",
+              "end": "distinguished from the form of thought proper."
+            }
+          ]
+        },
+        {
+          "type": "payoff",
+          "text": "what?"
+        }
+      ]
+    }
+  ]
+}

@@ -112,6 +112,173 @@
           "text": "what?"
         }
       ]
+    },
+    {
+      "id": "22_same-order",
+      "nr": 22,
+      "philosopher": "Hume",
+      "format": "Frage-Antwort",
+      "payoff_kind": "Pointe",
+      "tag": "why do you order the same thing every time?",
+      "caption": "constant conjunction of me and the carbonara",
+      "hashtags": "#philosophymemes #hume #philosophy #relatable",
+      "source_note": "Hume, An Enquiry Concerning Human Understanding V.i.36 (englisches Original, Ausg. L. A. Selby-Bigge, Gutenberg #9662)",
+      "items": [
+        {
+          "type": "hook",
+          "text": "her: why do you order the same thing every time?\n\nme, after reading hume:"
+        },
+        {
+          "type": "passage",
+          "src": "D. Hume · An Enquiry Concerning Human Understanding, §36",
+          "pieces": [
+            {
+              "file": "hume_enquiry_selby-bigge_9662.txt",
+              "start": "36. This principle is Custom or Habit.",
+              "end": "of all our conclusions from experience."
+            },
+            {
+              "file": "hume_enquiry_selby-bigge_9662.txt",
+              "start": "Custom, then, is the great guide of human life.",
+              "end": "as well as of the chief part of speculation."
+            }
+          ]
+        },
+        {
+          "type": "payoff",
+          "text": "the waiter didn't even ask"
+        }
+      ]
+    },
+    {
+      "id": "23_boundaries",
+      "nr": 23,
+      "philosopher": "Hegel",
+      "format": "Frage-Antwort",
+      "payoff_kind": "what?",
+      "tag": "you need to set boundaries",
+      "caption": "he set one and it immediately became an other",
+      "hashtags": "#philosophymemes #hegel #philosophy #therapy",
+      "source_note": "Hegel, The Logic (Encyclopaedia) §92 mit Zusatz, übers. W. Wallace (Gutenberg #55108). OCR-Fix: 'paternal to being' -> 'external to being' (Wallace 1892)",
+      "items": [
+        {
+          "type": "hook",
+          "text": "therapist: you need to learn to set boundaries\n\nhegel:"
+        },
+        {
+          "type": "passage",
+          "src": "G. W. F. Hegel · The Logic, §92 · tr. W. Wallace",
+          "pieces": [
+            {
+              "file": "hegel_logic_wallace.txt",
+              "start": "92.] (ß) Being, if kept distinct",
+              "end": "finitude and variability appertain to its being."
+            },
+            {
+              "file": "hegel_logic_wallace.txt",
+              "start": "In Being-there-and-then, the negation is still",
+              "end": "and their light dies away.",
+              "fix": [
+                [
+                  "paternal to being",
+                  "external to being"
+                ]
+              ]
+            },
+            {
+              "file": "hegel_logic_wallace.txt",
+              "start": "If we take a closer look at what a limit implies",
+              "end": "there is not something only, but an other as well."
+            }
+          ]
+        },
+        {
+          "type": "payoff",
+          "text": "what?"
+        }
+      ]
+    },
+    {
+      "id": "24_type",
+      "nr": 24,
+      "philosopher": "Berkeley",
+      "format": "Frage-Antwort",
+      "payoff_kind": "Pointe",
+      "tag": "so what's your type?",
+      "caption": "abstract ideas were never his type",
+      "hashtags": "#philosophymemes #berkeley #philosophy #dating",
+      "source_note": "Berkeley, A Treatise Concerning the Principles of Human Knowledge, Introduction §10 (englisches Original, Gutenberg #4723)",
+      "items": [
+        {
+          "type": "hook",
+          "text": "her: so what's your type?\n\nberkeley:"
+        },
+        {
+          "type": "passage",
+          "src": "G. Berkeley · Principles of Human Knowledge, Intro §10",
+          "pieces": [
+            {
+              "file": "berkeley_principles_4723.txt",
+              "start": "Whether others have this wonderful faculty",
+              "end": "all other abstract general ideas whatsoever."
+            }
+          ]
+        },
+        {
+          "type": "payoff",
+          "text": "he doesn't have a type. he has one guy with two heads"
+        }
+      ]
+    },
+    {
+      "id": "25_party-start",
+      "nr": 25,
+      "philosopher": "Kant",
+      "format": "Eskalation",
+      "payoff_kind": "what?",
+      "tag": "when does the party start?",
+      "caption": "he proved it starts and also that it never starts",
+      "hashtags": "#philosophymemes #kant #philosophy #relatable",
+      "source_note": "Kant, Critique of Pure Reason, Antinomy of Pure Reason, First Conflict (Thesis/Antithesis), übers. J. M. D. Meiklejohn (Gutenberg #4280)",
+      "items": [
+        {
+          "type": "hook",
+          "text": "me: so when does the party actually start?\n\nkant:"
+        },
+        {
+          "type": "passage",
+          "src": "I. Kant · Critique of Pure Reason, First Antinomy · tr. J. M. D. Meiklejohn",
+          "shrink": true,
+          "pieces": [
+            {
+              "file": "kant_critique_meiklejohn.txt",
+              "start": "The world has a beginning in time, and is also limited in regard to",
+              "end": "And this was the second thing to be proved.",
+              "fix": [
+                [
+                  "intuition,*",
+                  "intuition,"
+                ]
+              ]
+            },
+            {
+              "file": "kant_critique_meiklejohn.txt",
+              "start": "The world has no beginning, and no limits in space",
+              "end": "is infinite in regard to extension.",
+              "fix": [
+                [
+                  "extension.*",
+                  "extension."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "payoff",
+          "text": "what?"
+        }
+      ]
     }
   ]
 }
