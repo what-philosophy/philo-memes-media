@@ -1,0 +1,187 @@
+{
+  "week": "2026-KW53",
+  "posts": [
+    {
+      "id": "27_i-need-space",
+      "nr": 27,
+      "philosopher": "Kant",
+      "format": "Frage-Antwort",
+      "payoff_kind": "what?",
+      "tag": "i need some space",
+      "caption": "she meant the weekend",
+      "hashtags": "#philosophymemes #kant #philosophy #relationships",
+      "source_note": "Kant, Critique of Pure Reason, Transcendental Aesthetic §2, übers. J. M. D. Meiklejohn (Gutenberg #4280)",
+      "items": [
+        {
+          "type": "hook",
+          "text": "her: i think i need some space\n\nkant:"
+        },
+        {
+          "type": "passage",
+          "src": "I. Kant · Critique of Pure Reason, §2 · tr. J. M. D. Meiklejohn",
+          "pieces": [
+            {
+              "file": "kant_critique_meiklejohn.txt",
+              "start": "1. Space is not a conception which has been derived",
+              "end": "only possible through the said antecedent representation."
+            },
+            {
+              "file": "kant_critique_meiklejohn.txt",
+              "start": "2. Space then is a necessary representation a priori",
+              "end": "necessarily supplies the basis for external phenomena."
+            },
+            {
+              "file": "kant_critique_meiklejohn.txt",
+              "start": "4. Space is represented as an infinite given quantity.",
+              "end": "an intuition a priori, and not a conception."
+            }
+          ]
+        },
+        {
+          "type": "payoff",
+          "text": "what?"
+        }
+      ]
+    },
+    {
+      "id": "28_birthday",
+      "nr": 28,
+      "philosopher": "Locke",
+      "format": "Eskalation",
+      "payoff_kind": "Pointe",
+      "tag": "did you forget my birthday?",
+      "caption": "the print wore out",
+      "hashtags": "#philosophymemes #locke #philosophy #relationships",
+      "source_note": "Locke, An Essay Concerning Human Understanding II.10.5 (englisches Original, Gutenberg #10615)",
+      "items": [
+        {
+          "type": "hook",
+          "text": "her: did you forget my birthday?\n\nme, after reading locke:"
+        },
+        {
+          "type": "passage",
+          "src": "J. Locke · An Essay Concerning Human Understanding, II.x.5",
+          "shrink": true,
+          "pieces": [
+            {
+              "file": "locke_essay_vol1_10615.txt",
+              "start": "The memory of some men, it is true, is very tenacious",
+              "end": "as lasting as if graved in marble."
+            }
+          ]
+        },
+        {
+          "type": "payoff",
+          "text": "it was also our anniversary"
+        }
+      ]
+    },
+    {
+      "id": "29_what-are-you-thinking",
+      "nr": 29,
+      "philosopher": "Nietzsche",
+      "format": "Frage-Antwort",
+      "payoff_kind": "what?",
+      "tag": "what are you thinking about?",
+      "caption": "he wasn't. it was.",
+      "hashtags": "#philosophymemes #nietzsche #philosophy #dating",
+      "source_note": "Nietzsche, Beyond Good and Evil §17, übers. H. Zimmern (Gutenberg #4363); fix: Großschreibung am Satzanfang ('ONE thinks') wiederhergestellt",
+      "items": [
+        {
+          "type": "hook",
+          "text": "her: what are you thinking about?\n\nnietzsche:"
+        },
+        {
+          "type": "passage",
+          "src": "F. Nietzsche · Beyond Good and Evil, §17 · tr. H. Zimmern",
+          "pieces": [
+            {
+              "file": "nietzsche_bge_zimmern.txt",
+              "start": "17. With regard to the superstitions of logicians",
+              "end": "\"ego\" has refined itself).",
+              "fix": [
+                [
+                  "\"think.\" one thinks",
+                  "\"think.\" One thinks"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "payoff",
+          "text": "what?"
+        }
+      ]
+    },
+    {
+      "id": "30_gym",
+      "nr": 30,
+      "philosopher": "Hume",
+      "format": "Frage-Antwort",
+      "payoff_kind": "Pointe",
+      "tag": "this is the year i go to the gym",
+      "caption": "uniform experience since 2019",
+      "hashtags": "#philosophymemes #hume #philosophy #newyear",
+      "source_note": "Hume, An Enquiry Concerning Human Understanding X.i.90 (englisches Original, Ausg. L. A. Selby-Bigge, Gutenberg #9662)",
+      "items": [
+        {
+          "type": "hook",
+          "text": "me: this is the year i actually go to the gym\n\nhume:"
+        },
+        {
+          "type": "passage",
+          "src": "D. Hume · An Enquiry Concerning Human Understanding, §90",
+          "pieces": [
+            {
+              "file": "hume_enquiry_selby-bigge_9662.txt",
+              "start": "A miracle is a violation of the laws of nature; and as a firm",
+              "end": "an opposite proof, which is superior."
+            }
+          ]
+        },
+        {
+          "type": "payoff",
+          "text": "see you in february"
+        }
+      ]
+    },
+    {
+      "id": "31_new-year-new-me",
+      "nr": 31,
+      "philosopher": "Hegel",
+      "format": "Selbstwiderspruch",
+      "payoff_kind": "what?",
+      "tag": "new year, new me",
+      "caption": "the finite rises again the same as ever",
+      "hashtags": "#philosophymemes #hegel #philosophy #newyear",
+      "source_note": "Hegel, The Logic (Encyclopaedia) §§93-94 mit Zusatz, übers. W. Wallace (Gutenberg #55108)",
+      "items": [
+        {
+          "type": "hook",
+          "text": "me: new year, new me\n\nhegel:"
+        },
+        {
+          "type": "passage",
+          "src": "G. W. F. Hegel · The Logic, §§93–94 · tr. W. Wallace",
+          "pieces": [
+            {
+              "file": "hegel_logic_wallace.txt",
+              "start": "93.] Something becomes an other: this other is itself",
+              "end": "each of which calls up the other."
+            },
+            {
+              "file": "hegel_logic_wallace.txt",
+              "start": "It is tedious to expatiate in",
+              "end": "never leaves the region of the finite behind."
+            }
+          ]
+        },
+        {
+          "type": "payoff",
+          "text": "what?"
+        }
+      ]
+    }
+  ]
+}
