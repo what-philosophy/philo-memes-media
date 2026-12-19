@@ -182,6 +182,70 @@
           "text": "what?"
         }
       ]
+    },
+    {
+      "id": "32_calm",
+      "nr": 32,
+      "philosopher": "Berkeley",
+      "format": "Frage-Antwort",
+      "payoff_kind": "Pointe",
+      "tag": "philosophy will make me calm",
+      "caption": "back to the high-road of plain common sense",
+      "hashtags": "#philosophymemes #berkeley #philosophy #books",
+      "source_note": "Berkeley, A Treatise Concerning the Principles of Human Knowledge, Introduction §1 (englisches Original, Gutenberg #4723)",
+      "items": [
+        {
+          "type": "hook",
+          "text": "me: i started reading philosophy so i'd finally feel calm\n\nberkeley, page one:"
+        },
+        {
+          "type": "passage",
+          "src": "G. Berkeley · Principles of Human Knowledge, Introduction §1",
+          "pieces": [
+            {
+              "file": "berkeley_principles_4723.txt",
+              "start": "1. Philosophy being nothing else but THE STUDY OF WISDOM",
+              "end": "sit down in a forlorn Scepticism."
+            }
+          ]
+        },
+        {
+          "type": "payoff",
+          "text": "so the calm ones are the people who never opened the book"
+        }
+      ]
+    },
+    {
+      "id": "33_just-water",
+      "nr": 33,
+      "philosopher": "Hegel",
+      "format": "Frage-Antwort",
+      "payoff_kind": "what?",
+      "tag": "i'll just have water",
+      "caption": "it was tap",
+      "hashtags": "#philosophymemes #hegel #philosophy #relatable",
+      "source_note": "Hegel, Lectures on the History of Philosophy, Bd. 1, Thales, übers. E. S. Haldane (Gutenberg #51635)",
+      "items": [
+        {
+          "type": "hook",
+          "text": "me: i'll just have water, thanks\n\nhegel:"
+        },
+        {
+          "type": "passage",
+          "src": "G. W. F. Hegel · Lectures on the History of Philosophy, Thales · tr. E. S. Haldane",
+          "pieces": [
+            {
+              "file": "hegel_history_philosophy_v1_haldane_51635.txt",
+              "start": "The proposition of Thales, that water is the Absolute",
+              "end": "the thought that is one and one alone."
+            }
+          ]
+        },
+        {
+          "type": "payoff",
+          "text": "what?"
+        }
+      ]
     }
   ]
 }
