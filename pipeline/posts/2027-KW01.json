@@ -1,107 +1,235 @@
 {
-  "week": "2027-KW01",
-  "posts": [
+ "week": "2027-KW01",
+ "posts": [
+  {
+   "id": "34_always-goes-up",
+   "nr": 34,
+   "philosopher": "Hume",
+   "format": "Frage-Antwort",
+   "payoff_kind": "Pointe",
+   "tag": "trust me, it always goes up",
+   "caption": "past performance does not guarantee future results",
+   "hashtags": "#philosophymemes #hume #philosophy #money",
+   "source_note": "Hume, An Enquiry Concerning Human Understanding IV.ii.32 (englisches Original, Ausg. L. A. Selby-Bigge, Gutenberg #9662)",
+   "items": [
     {
-      "id": "34_always-goes-up",
-      "nr": 34,
-      "philosopher": "Hume",
-      "format": "Frage-Antwort",
-      "payoff_kind": "Pointe",
-      "tag": "trust me, it always goes up",
-      "caption": "past performance does not guarantee future results",
-      "hashtags": "#philosophymemes #hume #philosophy #money",
-      "source_note": "Hume, An Enquiry Concerning Human Understanding IV.ii.32 (englisches Original, Ausg. L. A. Selby-Bigge, Gutenberg #9662)",
-      "items": [
-        {
-          "type": "hook",
-          "text": "my friend: trust me, this coin has gone up every week\n\nhume:"
-        },
-        {
-          "type": "passage",
-          "src": "D. Hume · An Enquiry Concerning Human Understanding, §32",
-          "pieces": [
-            {
-              "file": "hume_enquiry_selby-bigge_9662.txt",
-              "start": "When a man says, _I have found, in all past instances",
-              "end": "founded on the supposition of that resemblance."
-            }
-          ]
-        },
-        {
-          "type": "payoff",
-          "text": "it went down the next week"
-        }
-      ]
+     "type": "hook",
+     "text": "my friend: trust me, this coin has gone up every week\n\nhume:"
     },
     {
-      "id": "35_listening",
-      "nr": 35,
-      "philosopher": "Kant",
-      "format": "Eskalation",
-      "payoff_kind": "what?",
-      "tag": "are you even listening to me?",
-      "caption": "i was accompanying all her representations",
-      "hashtags": "#philosophymemes #kant #philosophy #dating",
-      "source_note": "Kant, Critique of Pure Reason, Transcendental Deduction §12 (B §16), übers. J. M. D. Meiklejohn (Gutenberg #4280)",
-      "items": [
-        {
-          "type": "hook",
-          "text": "her: are you even listening to me?\n\nkant:"
-        },
-        {
-          "type": "passage",
-          "src": "I. Kant · Critique of Pure Reason, §12 · tr. J. M. D. Meiklejohn",
-          "shrink": true,
-          "pieces": [
-            {
-              "file": "kant_critique_meiklejohn.txt",
-              "start": "The “I think” must accompany all my representations",
-              "end": "From this primitive conjunction follow many important results."
-            },
-            {
-              "file": "kant_critique_meiklejohn.txt",
-              "start": "For example, this universal identity of the apperception",
-              "end": "only under the presupposition of a synthetical unity."
-            }
-          ]
-        },
-        {
-          "type": "payoff",
-          "text": "what?"
-        }
-      ]
+     "type": "passage",
+     "src": "D. Hume · An Enquiry Concerning Human Understanding, §32",
+     "pieces": [
+      {
+       "file": "hume_enquiry_selby-bigge_9662.txt",
+       "start": "When a man says, _I have found, in all past instances",
+       "end": "founded on the supposition of that resemblance."
+      }
+     ]
     },
     {
-      "id": "36_willpower",
-      "nr": 36,
-      "philosopher": "Nietzsche",
-      "format": "Frage-Antwort",
-      "payoff_kind": "what?",
-      "tag": "i don't have the willpower",
-      "caption": "the commanding party overslept",
-      "hashtags": "#philosophymemes #nietzsche #philosophy #motivation",
-      "source_note": "Nietzsche, Beyond Good and Evil §19, übers. H. Zimmern (Gutenberg #4363)",
-      "items": [
-        {
-          "type": "hook",
-          "text": "me: i just don't have the willpower to get up early\n\nnietzsche:"
-        },
-        {
-          "type": "passage",
-          "src": "F. Nietzsche · Beyond Good and Evil, §19 · tr. H. Zimmern",
-          "pieces": [
-            {
-              "file": "nietzsche_bge_zimmern.txt",
-              "start": "19. Philosophers are accustomed to speak of the will",
-              "end": "or which he believes renders obedience."
-            }
-          ]
-        },
-        {
-          "type": "payoff",
-          "text": "what?"
-        }
-      ]
+     "type": "payoff",
+     "text": "it went down the next week"
     }
-  ]
+   ]
+  },
+  {
+   "id": "35_listening",
+   "nr": 35,
+   "philosopher": "Kant",
+   "format": "Eskalation",
+   "payoff_kind": "what?",
+   "tag": "are you even listening to me?",
+   "caption": "i was accompanying all her representations",
+   "hashtags": "#philosophymemes #kant #philosophy #dating",
+   "source_note": "Kant, Critique of Pure Reason, Transcendental Deduction §12 (B §16), übers. J. M. D. Meiklejohn (Gutenberg #4280)",
+   "items": [
+    {
+     "type": "hook",
+     "text": "her: are you even listening to me?\n\nkant:"
+    },
+    {
+     "type": "passage",
+     "src": "I. Kant · Critique of Pure Reason, §12 · tr. J. M. D. Meiklejohn",
+     "shrink": true,
+     "pieces": [
+      {
+       "file": "kant_critique_meiklejohn.txt",
+       "start": "The “I think” must accompany all my representations",
+       "end": "From this primitive conjunction follow many important results."
+      },
+      {
+       "file": "kant_critique_meiklejohn.txt",
+       "start": "For example, this universal identity of the apperception",
+       "end": "only under the presupposition of a synthetical unity."
+      }
+     ]
+    },
+    {
+     "type": "payoff",
+     "text": "what?"
+    }
+   ]
+  },
+  {
+   "id": "36_willpower",
+   "nr": 36,
+   "philosopher": "Nietzsche",
+   "format": "Frage-Antwort",
+   "payoff_kind": "what?",
+   "tag": "i don't have the willpower",
+   "caption": "the commanding party overslept",
+   "hashtags": "#philosophymemes #nietzsche #philosophy #motivation",
+   "source_note": "Nietzsche, Beyond Good and Evil §19, übers. H. Zimmern (Gutenberg #4363)",
+   "items": [
+    {
+     "type": "hook",
+     "text": "me: i just don't have the willpower to get up early\n\nnietzsche:"
+    },
+    {
+     "type": "passage",
+     "src": "F. Nietzsche · Beyond Good and Evil, §19 · tr. H. Zimmern",
+     "pieces": [
+      {
+       "file": "nietzsche_bge_zimmern.txt",
+       "start": "19. Philosophers are accustomed to speak of the will",
+       "end": "or which he believes renders obedience."
+      }
+     ]
+    },
+    {
+     "type": "payoff",
+     "text": "what?"
+    }
+   ]
+  },
+  {
+   "id": "37_asleep",
+   "nr": 37,
+   "philosopher": "Locke",
+   "format": "Frage-Antwort",
+   "payoff_kind": "Pointe",
+   "tag": "you slept through the movie",
+   "caption": "it is doubted whether i thought at all last night",
+   "hashtags": "#philosophymemes #locke #philosophy #relatable",
+   "source_note": "Locke, An Essay Concerning Human Understanding II.1.10 (englisches Original, Gutenberg #10615)",
+   "items": [
+    {
+     "type": "hook",
+     "text": "her: you slept through the whole movie\n\nme, after reading locke:"
+    },
+    {
+     "type": "passage",
+     "src": "J. Locke · An Essay Concerning Human Understanding, II.i.10",
+     "pieces": [
+      {
+       "file": "locke_essay_vol1_10615.txt",
+       "start": "I confess myself to have one of those dull souls",
+       "end": "I appeal to mankind."
+      }
+     ]
+    },
+    {
+     "type": "payoff",
+     "text": "so technically i was never asleep, just not required to think"
+    }
+   ]
+  },
+  {
+   "id": "38_it-is-what-it-is",
+   "nr": 38,
+   "philosopher": "Hegel",
+   "format": "Frage-Antwort",
+   "payoff_kind": "what?",
+   "tag": "it is what it is",
+   "caption": "it is what it is, but only in reflection",
+   "hashtags": "#philosophymemes #hegel #philosophy #relatable",
+   "source_note": "Hegel, The Logic (Encyclopaedia) §§113-114, übers. W. Wallace (Gutenberg #55108)",
+   "items": [
+    {
+     "type": "hook",
+     "text": "me: it is what it is\n\nhegel:"
+    },
+    {
+     "type": "passage",
+     "src": "G. W. F. Hegel · The Logic, §§113–114 · tr. W. Wallace",
+     "pieces": [
+      {
+       "file": "hegel_logic_wallace.txt",
+       "start": "113.] Self-relation in Essence is the form of Identity",
+       "end": "and which shows in another."
+      }
+     ]
+    },
+    {
+     "type": "payoff",
+     "text": "what?"
+    }
+   ]
+  },
+  {
+   "id": "39_dog",
+   "nr": 39,
+   "philosopher": "Hume",
+   "format": "Frage-Antwort",
+   "payoff_kind": "Pointe",
+   "tag": "my dog understands every word",
+   "caption": "he answers to an arbitrary sound",
+   "hashtags": "#philosophymemes #hume #philosophy #dogs",
+   "source_note": "Hume, An Enquiry Concerning Human Understanding IX.83 (englisches Original, Ausg. L. A. Selby-Bigge, Gutenberg #9662)",
+   "items": [
+    {
+     "type": "hook",
+     "text": "me: my dog understands every single word i say\n\nhume:"
+    },
+    {
+     "type": "passage",
+     "src": "D. Hume · An Enquiry Concerning Human Understanding, §83",
+     "pieces": [
+      {
+       "file": "hume_enquiry_selby-bigge_9662.txt",
+       "start": "This is still more evident from the effects of discipline",
+       "end": "and with a certain tone and accent?"
+      }
+     ]
+    },
+    {
+     "type": "payoff",
+     "text": "so the dog is an empiricist and i am just a sound"
+    }
+   ]
+  },
+  {
+   "id": "40_same-restaurant",
+   "nr": 40,
+   "philosopher": "Hegel",
+   "format": "Frage-Antwort",
+   "payoff_kind": "what?",
+   "tag": "lets go back to that restaurant",
+   "caption": "no one can go twice into the same restaurant",
+   "hashtags": "#philosophymemes #hegel #philosophy #dating",
+   "source_note": "Hegel, Lectures on the History of Philosophy, Bd. 1, Heraclitus, übers. E. S. Haldane (Gutenberg #51635)",
+   "items": [
+    {
+     "type": "hook",
+     "text": "her: can we go back to that restaurant from our first date?\n\nhegel, on heraclitus:"
+    },
+    {
+     "type": "passage",
+     "src": "G. W. F. Hegel · Lectures on the History of Philosophy, Heraclitus · tr. E. S. Haldane",
+     "pieces": [
+      {
+       "file": "hegel_history_philosophy_v1_haldane_51635.txt",
+       "start": "For Heraclitus says: ",
+       "end": "what is, is not again."
+      }
+     ]
+    },
+    {
+     "type": "payoff",
+     "text": "what?"
+    }
+   ]
+  }
+ ]
 }

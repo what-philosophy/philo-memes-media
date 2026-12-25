@@ -1,0 +1,37 @@
+{
+ "week": "2027-KW02",
+ "posts": [
+  {
+   "id": "41_zero-distractions",
+   "nr": 41,
+   "philosopher": "Kant",
+   "format": "Frage-Antwort",
+   "payoff_kind": "Pointe",
+   "tag": "zero distractions",
+   "caption": "no resistance, no momentum",
+   "hashtags": "#philosophymemes #kant #philosophy #productivity",
+   "source_note": "Kant, Critique of Pure Reason, Introduction III (Einleitung, Taube), übers. J. M. D. Meiklejohn (Gutenberg #4280)",
+   "items": [
+    {
+     "type": "hook",
+     "text": "me: i would get so much more done with zero distractions\n\nkant:"
+    },
+    {
+     "type": "passage",
+     "src": "I. Kant · Critique of Pure Reason, Introduction · tr. J. M. D. Meiklejohn",
+     "pieces": [
+      {
+       "file": "kant_critique_meiklejohn.txt",
+       "start": "The light dove cleaving in free flight",
+       "end": "for its progress."
+      }
+     ]
+    },
+    {
+     "type": "payoff",
+     "text": "i cleared my desk. nothing happened"
+    }
+   ]
+  }
+ ]
+}

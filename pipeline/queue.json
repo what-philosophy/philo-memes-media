@@ -215,7 +215,7 @@
    "id": "22_same-order",
    "week": "2026-KW51",
    "date": "2026-12-23",
-   "status": "scheduled",
+   "status": "sent",
    "slides": 4,
    "tt_via": "metricool",
    "sound": true,
@@ -226,7 +226,7 @@
    "id": "23_boundaries",
    "week": "2026-KW51",
    "date": "2026-12-24",
-   "status": "scheduled",
+   "status": "sent",
    "slides": 5,
    "tt_via": "buffer",
    "sound": false
@@ -236,7 +236,7 @@
    "id": "24_type",
    "week": "2026-KW51",
    "date": "2026-12-25",
-   "status": "scheduled",
+   "status": "sent",
    "slides": 4,
    "tt_via": "metricool",
    "sound": true,
@@ -320,7 +320,7 @@
    "id": "32_calm",
    "week": "2026-KW53",
    "date": "2027-01-02",
-   "status": "ready",
+   "status": "scheduled",
    "tt_via": "metricool",
    "sound": true
   },
@@ -329,7 +329,7 @@
    "id": "33_just-water",
    "week": "2026-KW53",
    "date": "2027-01-03",
-   "status": "ready",
+   "status": "scheduled",
    "tt_via": "buffer",
    "sound": false
   },
@@ -338,7 +338,7 @@
    "id": "34_always-goes-up",
    "week": "2027-KW01",
    "date": "2027-01-04",
-   "status": "ready",
+   "status": "scheduled",
    "tt_via": "metricool",
    "sound": true
   },
@@ -359,6 +359,51 @@
    "status": "ready",
    "tt_via": "metricool",
    "sound": true
+  },
+  {
+   "nr": 37,
+   "id": "37_asleep",
+   "week": "2027-KW01",
+   "date": "2027-01-07",
+   "status": "ready",
+   "tt_via": "buffer",
+   "sound": false
+  },
+  {
+   "nr": 38,
+   "id": "38_it-is-what-it-is",
+   "week": "2027-KW01",
+   "date": "2027-01-08",
+   "status": "ready",
+   "tt_via": "metricool",
+   "sound": true
+  },
+  {
+   "nr": 39,
+   "id": "39_dog",
+   "week": "2027-KW01",
+   "date": "2027-01-09",
+   "status": "ready",
+   "tt_via": "buffer",
+   "sound": false
+  },
+  {
+   "nr": 40,
+   "id": "40_same-restaurant",
+   "week": "2027-KW01",
+   "date": "2027-01-10",
+   "status": "ready",
+   "tt_via": "metricool",
+   "sound": true
+  },
+  {
+   "nr": 41,
+   "id": "41_zero-distractions",
+   "week": "2027-KW02",
+   "date": "2027-01-11",
+   "status": "ready",
+   "tt_via": "buffer",
+   "sound": false
   }
  ]
 }
